@@ -1,0 +1,13 @@
+123
+ftp
+anonymous 
+root
+admin
+test
+guest
+info
+adm
+mysql
+user
+administrator
+oracle
